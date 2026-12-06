@@ -95,3 +95,7 @@ Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır. İçerikler kaynak
   <a href="https://medium.com/@bahattinyunus">Medium</a> •
   <a href="https://github.com/bahattinyunus">GitHub</a>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
